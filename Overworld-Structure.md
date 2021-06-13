@@ -50,3 +50,18 @@ The NARC containing these files can be found:
 | Width             | The width of the warp zone, in game units.                  | unsigned short |
 | Height            | The height of the warp zone, in game units.                 | unsigned short |
 | IsRail            | A flag that denotes if we are going into a RailSystem zone. | unsigned short |
+
+## Trigger
+| Field Name                          | Description                                                                         | Data Type      |
+|-------------------------------------|-------------------------------------------------------------------------------------|----------------|
+| Script ID                           | The script ID which will be used when the trigger is executed.                      | unsigned short |
+| Value Needed In Variable To Execute | The value needed in the variable $variable for the trigger to successfully execute. | unsigned short |
+| Variable                            | The variable that is being monitored for the value we want.                         | unsigned short |
+| Unknown                             | The purpose of this field has yet to be discovered.                                 | unsigned short |
+| Unknown 2                           | The purpose of this field has yet to be discovered.                                 | unsigned short |
+| X                                   | The world X position of the trigger.                                                | unsigned short |
+| Y                                   | The world Y position of the trigger.                                                | unsigned short |
+| Z                                   | The world Z position of the trigger.                                                | signed short   |
+| Width                               | The width of the trigger area.                                                      | unsigned short |
+| Height                              | The height of the trigger area.                                                     | unsigned short |
+| Unknown 3                           | The purpose of this field has yet to be discovered                                  | unsigned short |
