@@ -35,3 +35,18 @@ The NARC containing these files can be found:
 | Y                    | The world Y position of the NPC.                                                | unsigned short |
 | Unknown 3            | The purpose of this field has yet to be discovered.                             | unsigned short |
 | Z                    | The world Z position of this NPC.                                               | signed short   |
+
+## Warp
+| Field Name        | Description                                                 | Data Type      |
+|-------------------|-------------------------------------------------------------|----------------|
+| Target Zone       | The map header where this warp will teleport you to.        | unsigned short |
+| Target Warp       | The warp where you will be teleported to.                   | unsigned short |
+| Contact Direction | The direction you need to interact with the warp.           | unsigned byte  |
+| Transition Type   | The transition that will be played when warping.            | unsigned byte  |
+| Coordinate Type   | The type of coordinates you will be passing in.             | unsigned short |
+| X                 | The world X position of the warp.                           | unsigned short |
+| Z                 | The world Z position of the warp.                           | signed short   |
+| Y                 | The world Y position of the warp.                           | unsigned short |
+| Width             | The width of the warp zone, in game units.                  | unsigned short |
+| Height            | The height of the warp zone, in game units.                 | unsigned short |
+| IsRail            | A flag that denotes if we are going into a RailSystem zone. | unsigned short |
