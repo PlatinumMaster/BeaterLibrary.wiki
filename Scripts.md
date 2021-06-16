@@ -1,6 +1,37 @@
-# Script Plugins
+Scripts, in both Generation IV and Generation V, are stored in a collection which we call `script containers`.
 
-### The plugin overlays, and what map headers they correspond to:
+### Scripting Virtual Machine
+To do.
+
+
+### Binary structure
+```C
+struct ScriptCommand {
+    u16 ID;
+    byte[] Parameters;
+}
+struct ScriptData {
+    ScriptCommand[] Commands;
+}
+struct ScriptContainer {
+    // For each script container...
+    ScriptData * RelativeScriptHeader;
+    unsigned short StopCharacter = 0xFD13;
+    ScriptData[] Scripts;
+}
+```
+
+#### Script container header.
+| Data Type | Name |
+|-----------|-------|
+| `unsigned integer[NumberOfScriptCommands]` | RelativeOffsetsToScriptData |
+| `unsigned short` | HeaderStopCharacter |
+---
+### Script Plugins
+Commands with the property `ID` ≥ `0x3E8`correspond to map header specific commands, stored in an overlay. We call these script plugins.
+
+#### The plugin overlays, and what map headers they correspond to:
+---
 #### Overlay 50:
   - 66
   - 67
