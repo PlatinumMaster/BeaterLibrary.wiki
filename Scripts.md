@@ -21,12 +21,6 @@ struct ScriptContainer {
 }
 ```
 
-#### Script container header.
-| Data Type | Name |
-|-----------|-------|
-| `unsigned integer[NumberOfScriptCommands]` | RelativeOffsetsToScriptData |
-| `unsigned short` | HeaderStopCharacter |
----
 ### Script Plugins
 Commands with the property `ID` ≥ `0x3E8`correspond to map header specific commands, stored in an overlay. We call these script plugins.
 
